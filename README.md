@@ -79,42 +79,6 @@ Role
 Internship
 Year
 ```
-
----
-
-## Business Value
-This dashboard can help:
-- Training and Placement Cells  
-- Colleges track placement performance  
-- Students understand skill demand  
-- Recruiters analyze talent trends
-
----
-
-## Repository Structure
-```text
-Placement-Intelligence-Dashboard/
-│
-├── Placement_Intelligence_Dashboard.pbix
-├── placement_intelligence_dashboard_dataset.xlsx
-├── placement_intelligence_dashboard_dataset.csv
-├── Screenshot_26-4-2026_11422_.jpeg
-└── README.md
-```
-
----
-
-## Resume Project Description
-Built an interactive Power BI Placement Intelligence Dashboard to analyze placement trends, package distribution, recruiter activity, and skill-based placement patterns using KPI-driven insights and data visualization.
-
----
-
-## Future Enhancements
-- Predictive placement analytics  
-- Skill recommendation model  
-- Placement forecasting  
-- Machine learning integration
-
 ---
 
 ## Connect With Me
